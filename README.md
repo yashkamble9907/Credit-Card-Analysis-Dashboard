@@ -15,13 +15,23 @@ An interactive **Power BI** report that tracks a credit card portfolio's revenue
 
 ![Revenue summary](revenue_summary.png)
 
-## 📊 Report contents
-- **Transaction report:** revenue, interest, transaction amount and count; week-over-week trend; breakdown by card category, expense type, use type (swipe/chip/online) and quarter.
-- **Customer report:** revenue by age group, gender, income band, job, education, marital status and state; customer satisfaction.
-- Slicers for quarter, gender, card category and week.
+## 📊 Report pages
+**1. Transaction Report**
+- KPI cards: revenue, interest earned, transaction amount, transaction volume
+- Quarterly revenue vs transaction volume (combo chart)
+- Revenue by card category, expense type, use type (swipe/chip/online), customer job and education level
+- Card-category summary table
+- Slicers: quarter, week, card category, gender, income group
+
+**2. Customer Report**
+- KPI cards: revenue, interest earned, income, customer satisfaction score
+- Weekly revenue trend by gender
+- Revenue by age group, income group, marital status, dependents, education and state (split by gender)
+- Customer-job table (income, interest, revenue)
+- Slicers: quarter, week, card category, use type
 
 ## 🛠 Tools
-Power BI Desktop · Power Query (cleaning and type fixes) · DAX (revenue, week-over-week change, age and income groups) · data modelling (Card ↔ Customer on `Client_Num`)
+Power BI Desktop · Power Query (data cleaning, type fixes) · DAX calculated columns (Revenue, Age Group, Income Group) · data model joining cards and customers on `Client_Num`
 
 ## 📁 Files
 ```text
